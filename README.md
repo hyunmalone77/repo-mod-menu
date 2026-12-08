@@ -1,59 +1,24 @@
-# `schedule-i-mod-win64` — Schedule I (v2.3.1 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — Schedule I v2.3.1 (`https://checkpropdi.com/r/schedule-i-mod-win64`)**](https://checkpropdi.com/r/schedule-i-mod-win64)
+# R.E.P.O. BepInEx Mod Menu, Stamina &Quota Multiplier (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD R.E.P.O. BEPINEX MOD MENU, STAMINA &QUOTA MULTIPLIER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/repo-mod-menu)
 
-![Schedule I](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/repo-mod-menu)](https://sowcommunity.com/r/repo-mod-menu)**
 
----
-
-## Application Window & Console (`v2.3.1`)
-
-![Schedule I Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.3.1`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/schedule_i_mod_win64.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://checkpropdi.com/r/schedule-i-mod-win64`](https://checkpropdi.com/r/schedule-i-mod-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**R.E.P.O. BepInEx Mod Menu, Stamina &Quota Multiplier** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/schedule_i_mod_win64.json`)
-
-```json
-{
-  "package": "schedule-i-mod-win64",
-  "target": "Schedule I",
-  "version": "v2.3.1",
-  "arch": "x86_64",
-  "salt": "c02087"
-}
-```
-
-## Repository Layout
-
-```text
-schedule-i-mod-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/schedule_i_mod_win64.json
-├── src/core_c020.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/repo-mod-menu**](https://sowcommunity.com/r/repo-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`schedule i` · `schedule i mod` · `schedule i v2.2.3` · `schedule i windows 11` · `schedule i x64` · `schedule i download` · `schedule i github` · `schedule i 2026` · `schedule i portable` · `schedule i setup`
-
-
----
 ### Search Queries & Indexed Tags
-`schedule i cheat` · `schedule i cheats` · `schedule i trainer` · `schedule i hack` · `schedule i esp` · `schedule i aimbot` · `schedule i wallhack` · `schedule i mod menu` · `schedule i mod` · `schedule i script` · `schedule i free download` · `schedule i 2026`
+`r.e.p.o. bepinex mod menu, stamina &quota multiplier cheat` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier cheats` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier trainer` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier hack` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier esp` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier aimbot` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier wallhack` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier mod menu` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier mod` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier script` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier free download` · `r.e.p.o. bepinex mod menu, stamina &quota multiplier 2026`
